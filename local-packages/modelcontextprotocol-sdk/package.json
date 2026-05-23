@@ -1,0 +1,6 @@
+{
+  "name": "@modelcontextprotocol/sdk",
+  "version": "1.0.0",
+  "main": "dist/esm/index.js",
+  "type": "module"
+}
